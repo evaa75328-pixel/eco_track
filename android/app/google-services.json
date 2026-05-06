@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "941318200313",
+    "project_id": "eco-track-a5ee8",
+    "storage_bucket": "eco-track-a5ee8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:941318200313:android:9e35132464ac27c96afb28",
+        "android_client_info": {
+          "package_name": "com.example.eco_track"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfthkDmgrWUcN8t2UUmawwSd9PGb3q24I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
